@@ -10,3 +10,6 @@
 - Mantidas as chaves de salvamento e o conteúdo do prólogo da V0.5.0.
 ## V0.5.0
 - Redesign dos arquivos internos, mapa e conquistas.
+
+## V0.8.0
+- Prólogo reescrito em 30 cenas, família, diálogos sequenciais, diário de afinidade e deduções com feedback.
