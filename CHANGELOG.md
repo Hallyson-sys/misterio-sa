@@ -1,3 +1,8 @@
+# V0.7.0
+- Menu editorial inspirado na referência, com arte recortada sem botões.
+- Tipografia e fichas renovadas.
+- Salvamentos e narrativa preservados.
+
 # Histórico
 ## V0.6.0
 - Separação do HTML, CSS, dados narrativos, investigação, personagens, conquistas, mapa, salvamentos e interface.
